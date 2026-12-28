@@ -1,3 +1,13 @@
+# UPDATE 2.1.9 | 28/12/2026
+
+## Fixes
+
+- **Gutting a fish from the catch card works again.** Picking Gut on the catch card did nothing and the fish was lost. The fish now goes into your bag, the cutting game starts straight away and you get the meat. The Gut button only shows when you carry the right tool for that fish.
+- **Crab traps no longer look dead when you press E.** On servers without ox_lib, messages such as "not your trap" or "no traps found" were never shown, so nothing seemed to happen. Every message now shows on every setup, and a trap that failed to open once can be opened again without reconnecting.
+- **Pull a trap with E or Space as well as the mouse.** Before, only clicking worked, even though E opens the trap.
+- **Shop amounts are checked more strictly.** An amount that is not a real number is now refused.
+---
+
 # UPDATE 2.1.8 | 21/10/2026
 
 ## Fixes
