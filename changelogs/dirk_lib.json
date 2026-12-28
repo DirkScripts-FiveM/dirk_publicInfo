@@ -4,6 +4,52 @@
   "trailingNewline": true,
   "entries": [
     {
+      "version": "1.3.8",
+      "date": "28/12/2026",
+      "headingStyle": "pipe",
+      "word": "UPDATE",
+      "sections": [
+        {
+          "title": "Fixes",
+          "items": [
+            {
+              "parts": [
+                {
+                  "t": "text",
+                  "v": "**Scripts can now read the player's whole bag on qb-inventory, codem-inventory, ak47_inventory and dirk_inventory.** Anything that looked through all of it failed there. In Fishing Sim that meant fitting rod parts, the shops and gutting a fish from the catch card."
+                }
+              ]
+            },
+            {
+              "parts": [
+                {
+                  "t": "text",
+                  "v": "**Selling an item on qb-inventory no longer takes it without paying.** Items that carry their own details, such as a caught fish with its weight, were removed and then the sale stopped with an error."
+                }
+              ]
+            },
+            {
+              "parts": [
+                {
+                  "t": "text",
+                  "v": "**ak47_inventory uses its own calls.** Reading a slot, checking for room and saving item details used names it does not have. They now follow its documentation."
+                }
+              ]
+            },
+            {
+              "parts": [
+                {
+                  "t": "text",
+                  "v": "**codem-inventory can read a single slot and save item details,** and an item split over several stacks is now counted together."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "separatorBefore": true
+    },
+    {
       "version": "1.3.7",
       "date": "15/09/2026",
       "headingStyle": "pipe",
