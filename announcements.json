@@ -3,7 +3,7 @@
   "schema": 1,
   "versions": {
     "dirk_lib": "1.3.7",
-    "dirk_fishing": "2.1.8",
+    "dirk_fishing": "2.1.9",
     "dirk_multichar": "1.5.6",
     "dirk_projectCars": "1.1.9"
   },
